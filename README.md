@@ -69,7 +69,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
 ├───checks
 │   ├───aarch64-darwin
 │   │   ├───certstrap: derivation 'certstrap-1.4.1'
-│   │   ├───dsd-fme: derivation 'dsd-fme-2026-11-17'
+│   │   ├───dsd-fme: derivation 'dsd-fme-2026-12-04'
 │   │   ├───itpp: derivation 'it++-4.3.1'
 │   │   ├───m17-fme: derivation 'm17-fme-2026-01-26'
 │   │   ├───mbelib: derivation 'mbelib-1.3.0'
@@ -79,7 +79,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
 │   │   └───sdrpp-brown-server: derivation 'sdrpp-brown-1.2.1-2026-05-08'
 │   ├───aarch64-linux
 │   │   ├───certstrap: derivation 'certstrap-1.4.1'
-│   │   ├───dsd-fme: derivation 'dsd-fme-2026-11-17'
+│   │   ├───dsd-fme: derivation 'dsd-fme-2026-12-04'
 │   │   ├───itpp: derivation 'it++-4.3.1'
 │   │   ├───m17-fme: derivation 'm17-fme-2026-01-26'
 │   │   ├───mbelib: derivation 'mbelib-1.3.0'
@@ -89,7 +89,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
 │   │   └───sdrpp-brown-server: derivation 'sdrpp-brown-1.2.1-2026-05-08'
 │   ├───x86_64-darwin
 │   │   ├───certstrap: derivation 'certstrap-1.4.1'
-│   │   ├───dsd-fme: derivation 'dsd-fme-2026-11-17'
+│   │   ├───dsd-fme: derivation 'dsd-fme-2026-12-04'
 │   │   ├───itpp: derivation 'it++-4.3.1'
 │   │   ├───m17-fme: derivation 'm17-fme-2026-01-26'
 │   │   ├───mbelib: derivation 'mbelib-1.3.0'
@@ -99,7 +99,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
 │   │   └───sdrpp-brown-server: derivation 'sdrpp-brown-1.2.1-2026-05-08'
 │   └───x86_64-linux
 │       ├───certstrap: derivation 'certstrap-1.4.1'
-│       ├───dsd-fme: derivation 'dsd-fme-2026-11-17'
+│       ├───dsd-fme: derivation 'dsd-fme-2026-12-04'
 │       ├───itpp: derivation 'it++-4.3.1'
 │       ├───m17-fme: derivation 'm17-fme-2026-01-26'
 │       ├───mbelib: derivation 'mbelib-1.3.0'
@@ -131,7 +131,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
 └───packages
     ├───aarch64-darwin
     │   ├───certstrap: package 'certstrap-1.4.1'
-    │   ├───dsd-fme: package 'dsd-fme-2026-11-17'
+    │   ├───dsd-fme: package 'dsd-fme-2026-12-04'
     │   ├───itpp: package 'it++-4.3.1'
     │   ├───m17-fme: package 'm17-fme-2026-01-26'
     │   ├───mbelib: package 'mbelib-1.3.0'
@@ -141,7 +141,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
     │   └───sdrpp-brown-server: package 'sdrpp-brown-1.2.1-2026-05-08'
     ├───aarch64-linux
     │   ├───certstrap: package 'certstrap-1.4.1'
-    │   ├───dsd-fme: package 'dsd-fme-2026-11-17'
+    │   ├───dsd-fme: package 'dsd-fme-2026-12-04'
     │   ├───itpp: package 'it++-4.3.1'
     │   ├───m17-fme: package 'm17-fme-2026-01-26'
     │   ├───mbelib: package 'mbelib-1.3.0'
@@ -151,7 +151,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
     │   └───sdrpp-brown-server: package 'sdrpp-brown-1.2.1-2026-05-08'
     ├───x86_64-darwin
     │   ├───certstrap: package 'certstrap-1.4.1'
-    │   ├───dsd-fme: package 'dsd-fme-2026-11-17'
+    │   ├───dsd-fme: package 'dsd-fme-2026-12-04'
     │   ├───itpp: package 'it++-4.3.1'
     │   ├───m17-fme: package 'm17-fme-2026-01-26'
     │   ├───mbelib: package 'mbelib-1.3.0'
@@ -161,7 +161,7 @@ git+file:///Users/socheat/Workspace/github.com/socheatsok78/nur
     │   └───sdrpp-brown-server: package 'sdrpp-brown-1.2.1-2026-05-08'
     └───x86_64-linux
         ├───certstrap: package 'certstrap-1.4.1'
-        ├───dsd-fme: package 'dsd-fme-2026-11-17'
+        ├───dsd-fme: package 'dsd-fme-2026-12-04'
         ├───itpp: package 'it++-4.3.1'
         ├───m17-fme: package 'm17-fme-2026-01-26'
         ├───mbelib: package 'mbelib-1.3.0'
