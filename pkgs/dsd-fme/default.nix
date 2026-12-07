@@ -20,15 +20,15 @@ assert portaudioSupport -> portaudio != null;
 
 stdenv.mkDerivation rec {
   pname = "dsd-fme";
-  pversion = "2026-11-23";
+  pversion = "2026-12-04";
   name = "${pname}-${pversion}";
 
-  rev = "d6b64f35b09f7886cef7b996ead1f910521cb6ac";
+  rev = "cb579258e11d489693005683388384a7de24896b";
   src = fetchFromGitHub {
     owner = "lwvmobile";
     repo = "dsd-fme";
     rev = rev;
-    sha256 = "sha256-7HzSInD1hUDU2yQz6XTL0FSpMMODsnIlQD0Z2rziapU=";
+    sha256 = "sha256-U2Sw8TS+ZG2JEMhcdX2PCVALhqFjZcFLIljDSzl4+s4=";
   };
 
   nativeBuildInputs = [
