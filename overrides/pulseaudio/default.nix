@@ -26,11 +26,18 @@
 }).overrideAttrs
   (
     finalAttrs: previousAttrs: {
-      nativeBuildInputs = previousAttrs.nativeBuildInputs ++ [ glib ];
+      # orcc (ORC compiler) must run on the build platform.
+      nativeBuildInputs =
+        previousAttrs.nativeBuildInputs
+        ++ lib.optionals (stdenv.hostPlatform.isDarwin) [
+          orc
+        ];
 
+      # glib-2.0 / orc-0.4 are host libraries resolved via pkg-config.
       buildInputs =
         previousAttrs.buildInputs
         ++ lib.optionals (stdenv.hostPlatform.isDarwin) [
+          glib
           orc
         ];
 
